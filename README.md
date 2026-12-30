@@ -18,14 +18,16 @@
 
 Cybersecurity undergraduate at Sengunthar Engineering College, working toward a B.E. in Computer Science and Engineering (Cyber Security), expected May 2028.
 
-I’m building hands-on experience in security operations, authentication log analysis, threat detection, and incident response. My featured project, **LogSentinel AI**, explores how rule-based and machine-learning methods can help identify suspicious login activity.
+I’m building hands-on experience in security operations, authentication log analysis, threat detection, and incident response. My featured projects are **LogSentinel AI**, which explores rule-based and machine-learning detection of suspicious logins, and a **Wazuh SOC Home Lab** for endpoint monitoring and alert investigation.
 
 ## Focus Areas
 
 <p>
   <img src="https://img.shields.io/badge/SOC_Operations-1E3A8A?style=flat-square" alt="SOC Operations">
+  <img src="https://img.shields.io/badge/SIEM-1E3A8A?style=flat-square" alt="SIEM">
   <img src="https://img.shields.io/badge/Threat_Detection-1E3A8A?style=flat-square" alt="Threat Detection">
   <img src="https://img.shields.io/badge/Log_Analysis-1E3A8A?style=flat-square" alt="Log Analysis">
+  <img src="https://img.shields.io/badge/File_Integrity_Monitoring-1E3A8A?style=flat-square" alt="File Integrity Monitoring">
   <img src="https://img.shields.io/badge/Incident_Response-1E3A8A?style=flat-square" alt="Incident Response">
   <img src="https://img.shields.io/badge/Network_Security-1E3A8A?style=flat-square" alt="Network Security">
   <img src="https://img.shields.io/badge/OWASP_Top_10-1E3A8A?style=flat-square" alt="OWASP Top 10">
@@ -34,18 +36,20 @@ I’m building hands-on experience in security operations, authentication log an
 ## Tools & Technologies
 
 <p>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge" alt="Wazuh">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
 **Also used:** JavaScript · HTML · CSS · NumPy · SHAP · Flask · Altair · pytest · GitHub
 
-## Featured Project
+## Featured Projects
 
 ### 🔎 [LogSentinel AI](https://github.com/pavithra-l-25/LogSentinel_AI)
 
@@ -58,13 +62,26 @@ A security log analysis application for exploring suspicious authentication acti
 
 `Python` `pandas` `scikit-learn` `SQLite` `Streamlit` `Altair` `pytest`
 
+### 🛡️ [Wazuh SOC Home Lab](https://github.com/pavithra-l-25/wazuh-soc-home-lab)
+
+A small SOC lab with a Wazuh server monitoring a Kali Linux endpoint.
+
+- Deployed the Wazuh agent on Kali Linux in VirtualBox.
+- Simulated failed `sudo` logins and investigated the alert.
+- Configured real-time File Integrity Monitoring.
+- Detected file creation, modification, and deletion.
+
+`Wazuh` `Kali Linux` `VirtualBox` `SIEM` `FIM`
+
 ## Certifications
 
 | Certification | Provider |
 |---|---|
 | Security+ (SY0-701) | CompTIA |
+| Certified in Cybersecurity (CC) | (ISC)² |
 | Cybersecurity Professional Certificate | Google |
 | Fundamentals of Cybersecurity (EDU-102) | Zscaler |
+| Security Operations Fundamentals | Palo Alto Networks |
 | Network Security Fundamentals | Palo Alto Networks |
 | Cloud Security Fundamentals | Palo Alto Networks |
 | Cybersecurity Fundamentals | Palo Alto Networks |
